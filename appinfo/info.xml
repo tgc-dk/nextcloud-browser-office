@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>browser_office</id>
+    <name>Browser Office (powered by OpenDocument.core)</name>
+    <summary>View and edit office documents in the browser</summary>
+    <description><![CDATA[View OpenDocument, Microsoft Office, Apple iWork, RTF and PDF files in Nextcloud. Edit and save OpenDocument, Office Open XML, CSV and plain text files.
+
+Documents are rendered and edited in the browser by [OpenDocument.core](https://github.com/opendocument-app/OpenDocument.core), compiled to WebAssembly. No document server is required.
+
+This app is an independent project. It is not affiliated with or endorsed by the OpenDocument.core project.]]></description>
+    <version>0.1.0</version>
+    <licence>AGPL-3.0-or-later</licence>
+    <author mail="second@tgc.dk">Tomas Groth</author>
+    <namespace>BrowserOffice</namespace>
+    <category>office</category>
+    <category>files</category>
+    <website>https://gitlab.com/tgc-dk/nextcloud-browser-office</website>
+    <bugs>https://gitlab.com/tgc-dk/nextcloud-browser-office/-/issues</bugs>
+    <repository type="git">https://gitlab.com/tgc-dk/nextcloud-browser-office.git</repository>
+    <dependencies>
+        <nextcloud min-version="33" max-version="35"/>
+    </dependencies>
+</info>

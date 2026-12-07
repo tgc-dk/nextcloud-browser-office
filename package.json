@@ -1,0 +1,35 @@
+{
+  "name": "browser_office",
+  "version": "0.1.0",
+  "description": "Nextcloud app for viewing and editing office documents in the browser",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "author": "Tomas Groth <second@tgc.dk>",
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.com/tgc-dk/nextcloud-browser-office.git"
+  },
+  "bugs": "https://gitlab.com/tgc-dk/nextcloud-browser-office/-/issues",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "package": "npm run build && mkdir -p build && tar -czf build/browser_office.tar.gz --transform 's,^,browser_office/,' appinfo css img js l10n lib licenses src templates build.mjs package.json package-lock.json tsconfig.json CHANGELOG.md LICENSE README.md THIRD-PARTY-NOTICES.md"
+  },
+  "dependencies": {
+    "@nextcloud/auth": "^2.6.0",
+    "@nextcloud/files": "^4.1.1",
+    "@nextcloud/initial-state": "^3.0.0",
+    "@nextcloud/l10n": "^3.4.1",
+    "@nextcloud/router": "^3.2.0",
+    "@opendocument/odr-core": "^7.12.6"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "minimatch": "^11.0.10"
+  }
+}

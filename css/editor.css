@@ -1,0 +1,112 @@
+#browser-office-editor {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	height: 100%;
+	min-height: 0;
+	background: var(--color-main-background);
+}
+
+.browser-office-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: calc(var(--default-grid-baseline, 4px) * 2);
+	padding: calc(var(--default-grid-baseline, 4px) * 2) calc(var(--default-grid-baseline, 4px) * 3);
+	border-bottom: 1px solid var(--color-border);
+}
+
+.browser-office-title {
+	font-weight: bold;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	max-width: 30vw;
+	margin-inline-end: calc(var(--default-grid-baseline, 4px) * 2);
+}
+
+.browser-office-group {
+	display: flex;
+	align-items: center;
+	gap: 2px;
+}
+
+.browser-office-group[hidden],
+.browser-office-button[hidden] {
+	display: none;
+}
+
+.browser-office-status {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	text-align: end;
+	color: var(--color-text-maxcontrast);
+}
+
+.browser-office-status--error {
+	color: var(--color-element-error, var(--color-error));
+}
+
+button.browser-office-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--default-grid-baseline, 4px);
+	min-width: var(--default-clickable-area, 34px);
+	min-height: var(--default-clickable-area, 34px);
+	margin: 0;
+	padding: 0 calc(var(--default-grid-baseline, 4px) * 2);
+	border: 0;
+	border-radius: var(--border-radius-element, var(--border-radius-large));
+	background: transparent;
+	color: var(--color-main-text);
+	font-weight: normal;
+}
+
+button.browser-office-button svg {
+	width: 20px;
+	height: 20px;
+	fill: currentColor;
+	flex: none;
+}
+
+button.browser-office-button:hover:not(:disabled),
+button.browser-office-button:focus-visible {
+	background: var(--color-background-hover);
+}
+
+button.browser-office-button--active,
+button.browser-office-button--active:hover:not(:disabled) {
+	background: var(--color-primary-element-light);
+	color: var(--color-primary-element-light-text);
+}
+
+button.browser-office-button--primary:not(:disabled) {
+	background: var(--color-primary-element);
+	color: var(--color-primary-element-text);
+}
+
+button.browser-office-button--primary:hover:not(:disabled) {
+	background: var(--color-primary-element-hover);
+}
+
+button.browser-office-button:disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+
+.browser-office-stage {
+	flex: 1;
+	min-height: 0;
+	background: var(--color-background-dark);
+}
+
+.browser-office-frame {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
