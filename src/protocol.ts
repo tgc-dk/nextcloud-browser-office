@@ -8,16 +8,16 @@
  * `window.postMessage` and transfers the port. */
 export const INIT = 'browser-office:init';
 
-/** Methods of the document's `odr` object that the editor page may call.
- * The bridge rejects any call not listed here. */
+/** Calls the editor page may make. Each is a method of the document's `odr`
+ * object, except `editing.takeOperations`, which the bridge implements. The
+ * bridge rejects any call not listed here. */
 export const CALLS = [
   'editing.enable',
   'editing.disable',
   'editing.isEnabled',
   'editing.isEditable',
   'editing.supports',
-  'editing.getOperations',
-  'editing.committed',
+  'editing.takeOperations',
   'editing.undo',
   'editing.redo',
   'editing.format',

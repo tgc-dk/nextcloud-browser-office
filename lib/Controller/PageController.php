@@ -15,6 +15,7 @@ use OCP\AppFramework\Http\ContentSecurityPolicy;
 use OCP\AppFramework\Http\Response;
 use OCP\AppFramework\Http\TemplateResponse;
 use OCP\AppFramework\Services\IInitialState;
+use OCP\Config\IUserConfig;
 use OCP\Files\File;
 use OCP\Files\IRootFolder;
 use OCP\IRequest;
@@ -25,6 +26,7 @@ class PageController extends Controller {
 		IRequest $request,
 		private IRootFolder $rootFolder,
 		private IInitialState $initialState,
+		private IUserConfig $userConfig,
 		private ?string $userId,
 	) {
 		parent::__construct(Application::APP_ID, $request);
@@ -58,6 +60,11 @@ class PageController extends Controller {
 			'size' => $node->getSize(),
 			'writable' => $node->isUpdateable(),
 		]);
+		$this->initialState->provideInitialState('hideEditWarning', $this->userConfig->getValueBool(
+			(string)$this->userId,
+			Application::APP_ID,
+			SettingsController::HIDE_EDIT_WARNING,
+		));
 
 		Util::addScript(Application::APP_ID, 'browser_office-editor');
 		Util::addStyle(Application::APP_ID, 'editor');

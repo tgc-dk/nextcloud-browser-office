@@ -27,6 +27,10 @@ edit it cannot write back to the file.
 Password-protected documents open read-only, because the engine cannot save
 with a password.
 
+Before editing starts, a warning explains that unsupported content may not be
+preserved. Each user can turn the warning off in the dialog. To show it again
+for a user, run `occ user:setting <user> browser_office hide_edit_warning --delete`.
+
 New text documents (odt), spreadsheets (ods) and presentations (odp) can be
 created from the "New" menu of the Files app.
 

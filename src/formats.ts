@@ -9,15 +9,17 @@ export const OFFICE_EXTENSIONS = new Set([
   // Office Open XML
   'docx', 'docm', 'dotx', 'dotm', 'xlsx', 'xlsm', 'xltx', 'xltm', 'pptx', 'pptm', 'ppsx', 'potx',
   // Legacy Microsoft binary
-  'doc', 'dot', 'xls', 'xlt', 'ppt', 'pps',
+  'doc', 'xls', 'xlt', 'ppt', 'pps',
   // Apple iWork
-  'pages', 'numbers', 'key',
+  'pages', 'numbers',
   'rtf',
 ]);
 
-/** Formats Nextcloud already has a viewer for. The action is a menu entry
- * only. */
-export const OTHER_EXTENSIONS = new Set(['pdf', 'csv', 'txt', 'md']);
+/** Formats for which the action is a menu entry only: Nextcloud already has
+ * a viewer for them (pdf, csv, txt, md), or the extension is also used for
+ * unrelated files (key: Keynote or private key; dot: Word template or
+ * Graphviz). */
+export const OTHER_EXTENSIONS = new Set(['pdf', 'csv', 'txt', 'md', 'key', 'dot']);
 
 export function extensionOf(name: string): string {
   const dot = name.lastIndexOf('.');

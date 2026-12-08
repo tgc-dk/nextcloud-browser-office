@@ -41,6 +41,15 @@ OC.L10N.register(
         "New document": "Neues Dokument",
         "New spreadsheet": "Neue Tabelle",
         "New presentation": "Neue Präsentation",
-        "This link is part of the document. Open it in a new tab?": "Dieser Link ist Teil des Dokuments. In einem neuen Tab öffnen?"
+        "This link is part of the document. Open it in a new tab?": "Dieser Link ist Teil des Dokuments. In einem neuen Tab öffnen?",
+        "Could not create the file.": "Die Datei konnte nicht erstellt werden.",
+        "The document view did not respond.": "Die Dokumentansicht hat nicht reagiert.",
+        "The document is not loaded yet.": "Das Dokument ist noch nicht geladen.",
+        "The changes could not be applied to the document.": "Die Änderungen konnten nicht auf das Dokument angewendet werden.",
+        "Editing has limitations": "Die Bearbeitung ist eingeschränkt",
+        "This editor supports only a part of what office documents can contain. Content it does not support, such as tracked changes, comments or macros, may not be preserved when you save.": "Dieser Editor unterstützt nur einen Teil dessen, was Office-Dokumente enthalten können. Nicht unterstützte Inhalte wie nachverfolgte Änderungen, Kommentare oder Makros bleiben beim Speichern möglicherweise nicht erhalten.",
+        "Keep a copy of important documents before you edit them here.": "Erstellen Sie eine Kopie wichtiger Dokumente, bevor Sie sie hier bearbeiten.",
+        "Do not show this warning again": "Diese Warnung nicht mehr anzeigen",
+        "Cancel": "Abbrechen"
     },
 "nplurals=2; plural=(n != 1);");

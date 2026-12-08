@@ -29,6 +29,14 @@ function call(id: number, name: string, args: unknown[]): void {
     return;
   }
   try {
+    if (name === 'editing.takeOperations') {
+      // Read and reset the operation log in one step. If these were two
+      // calls, an edit made between them would be reset without being read.
+      const operations = odr?.editing.getOperations();
+      odr?.editing.committed();
+      send({ type: 'result', id, value: plain(operations) });
+      return;
+    }
     let target: any = odr;
     const path = name.split('.');
     const method = path.pop() as string;

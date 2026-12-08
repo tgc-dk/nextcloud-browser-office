@@ -40,7 +40,16 @@
         "New document": "Nyt dokument",
         "New spreadsheet": "Nyt regneark",
         "New presentation": "Ny præsentation",
-        "This link is part of the document. Open it in a new tab?": "Dette link er en del af dokumentet. Vil du åbne det i en ny fane?"
+        "This link is part of the document. Open it in a new tab?": "Dette link er en del af dokumentet. Vil du åbne det i en ny fane?",
+        "Could not create the file.": "Filen kunne ikke oprettes.",
+        "The document view did not respond.": "Dokumentvisningen svarede ikke.",
+        "The document is not loaded yet.": "Dokumentet er ikke indlæst endnu.",
+        "The changes could not be applied to the document.": "Ændringerne kunne ikke anvendes på dokumentet.",
+        "Editing has limitations": "Redigering har begrænsninger",
+        "This editor supports only a part of what office documents can contain. Content it does not support, such as tracked changes, comments or macros, may not be preserved when you save.": "Denne editor understøtter kun en del af det, kontordokumenter kan indeholde. Indhold, den ikke understøtter, f.eks. registrerede ændringer, kommentarer eller makroer, bevares muligvis ikke, når du gemmer.",
+        "Keep a copy of important documents before you edit them here.": "Gem en kopi af vigtige dokumenter, før du redigerer dem her.",
+        "Do not show this warning again": "Vis ikke denne advarsel igen",
+        "Cancel": "Annuller"
     },
     "pluralForm": "nplurals=2; plural=(n != 1);"
 }

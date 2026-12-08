@@ -40,7 +40,16 @@
         "New document": "Nuevo documento",
         "New spreadsheet": "Nueva hoja de cálculo",
         "New presentation": "Nueva presentación",
-        "This link is part of the document. Open it in a new tab?": "Este enlace forma parte del documento. ¿Desea abrirlo en una pestaña nueva?"
+        "This link is part of the document. Open it in a new tab?": "Este enlace forma parte del documento. ¿Desea abrirlo en una pestaña nueva?",
+        "Could not create the file.": "No se pudo crear el archivo.",
+        "The document view did not respond.": "La vista del documento no respondió.",
+        "The document is not loaded yet.": "El documento aún no se ha cargado.",
+        "The changes could not be applied to the document.": "No se pudieron aplicar los cambios al documento.",
+        "Editing has limitations": "La edición tiene limitaciones",
+        "This editor supports only a part of what office documents can contain. Content it does not support, such as tracked changes, comments or macros, may not be preserved when you save.": "Este editor solo admite una parte de lo que pueden contener los documentos de oficina. Es posible que el contenido no admitido, como el control de cambios, los comentarios o las macros, no se conserve al guardar.",
+        "Keep a copy of important documents before you edit them here.": "Guarde una copia de los documentos importantes antes de editarlos aquí.",
+        "Do not show this warning again": "No volver a mostrar esta advertencia",
+        "Cancel": "Cancelar"
     },
     "pluralForm": "nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;"
 }

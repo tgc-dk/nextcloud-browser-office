@@ -16,7 +16,7 @@ This app is an independent project. It is not affiliated with or endorsed by the
     <category>office</category>
     <category>files</category>
     <website>https://github.com/tgc-dk/nextcloud-browser-office</website>
-    <bugs>https://github.com/tgc-dk/nextcloud-browser-office/-/issues</bugs>
+    <bugs>https://github.com/tgc-dk/nextcloud-browser-office/issues</bugs>
     <repository type="git">https://github.com/tgc-dk/nextcloud-browser-office.git</repository>
     <dependencies>
         <nextcloud min-version="33" max-version="35"/>

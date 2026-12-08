@@ -28,18 +28,26 @@ async function create(extension: keyof typeof ICONS, label: string, folder: IFol
   const name = entered.toLowerCase().endsWith(`.${extension}`) ? entered : `${entered}.${extension}`;
 
   const bytes = Uint8Array.from(atob(__EMPTY_DOCUMENTS__[extension]), (char) => char.charCodeAt(0));
-  const response = await fetch(`${folder.encodedSource}/${encodeURIComponent(name)}`, {
-    method: 'PUT',
-    headers: {
-      requesttoken: getRequestToken() ?? '',
-      'X-Requested-With': 'XMLHttpRequest',
-      'Content-Type': 'application/octet-stream',
-      // Fail if the file exists instead of overwriting it.
-      'If-None-Match': '*',
-    },
-    body: bytes,
-    credentials: 'same-origin',
-  });
+  let response: Response;
+  try {
+    response = await fetch(`${folder.encodedSource}/${encodeURIComponent(name)}`, {
+      method: 'PUT',
+      headers: {
+        requesttoken: getRequestToken() ?? '',
+        'X-Requested-With': 'XMLHttpRequest',
+        'Content-Type': 'application/octet-stream',
+        // Fail if the file exists instead of overwriting it.
+        'If-None-Match': '*',
+      },
+      body: bytes,
+      credentials: 'same-origin',
+    });
+  } catch (error) {
+    // The request was not sent or got no response, for example when offline.
+    console.error('[browser_office]', error);
+    window.alert(t(APP, 'Could not create the file.'));
+    return;
+  }
   if (response.status === 412) {
     window.alert(t(APP, 'A file with this name already exists.'));
     return;
