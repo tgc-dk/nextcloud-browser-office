@@ -6,6 +6,8 @@ compiled to WebAssembly (`@opendocument/odr-core`). No document server is
 required: the file is loaded over WebDAV, rendered and edited in the browser,
 and saved back over WebDAV.
 
+![A text document open for editing in Browser Office](screenshots/text-document.png)
+
 This app is an independent project. It is not affiliated with or endorsed by
 the OpenDocument.core project.
 
